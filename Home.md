@@ -1,6 +1,5 @@
 **Welcome to the BlockBreaker wiki!**
 Main idea of the game is to make a simple 3D Blockbreaker game in a week or so.
-Some Blockbreaker games:
 ---
 Game mechanics :
 ---
