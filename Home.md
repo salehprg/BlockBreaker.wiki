@@ -1,9 +1,9 @@
 **Welcome to the BlockBreaker wiki!**
 Main idea of the game is to make a simple 3D Blockbreaker game in a week or so.
 ---
-Game mechanics :
+Game mechanics
 ---
-Powerups and powerdowns:
+Powerups and Powerdowns
 Beneficial and non-beneficial powers the player collects:
 1. Ball getting bigger or smaller
 2. Player block getting bigger or smaller
